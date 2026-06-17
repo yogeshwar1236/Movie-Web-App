@@ -2,6 +2,8 @@
 
 A modern **Over-the-Top (OTT) streaming platform** built with React and Vite. Browse popular movies, search for your favorites, and manage a personalized collection of watched or bookmarked films.
 
+**Deployement Link** - https://movie-web-app-zeta-one.vercel.app/
+
 ## Features
 
 - 🎬 **Browse Popular Movies** - Discover trending movies on the home page
